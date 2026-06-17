@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\bin\Debug\net8.0\GLMS-CORE-APP.Shared.deps.json
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\bin\Debug\net8.0\GLMS-CORE-APP.Shared.runtimeconfig.json
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\bin\Debug\net8.0\GLMS-CORE-APP.Shared.dll
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\bin\Debug\net8.0\GLMS-CORE-APP.Shared.pdb
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\GLMS-CORE-APP.Shared.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\GLMS-CORE-APP.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\GLMS-CORE-APP.Shared.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\GLMS-CORE-APP.Shared.AssemblyInfo.cs
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\GLMS-CORE-APP.Shared.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\GLMS-CORE-APP.Shared.dll
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\refint\GLMS-CORE-APP.Shared.dll
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\GLMS-CORE-APP.Shared.pdb
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\GLMS-CORE-APP.Shared.genruntimeconfig.cache
+C:\Users\User\source\repos\GLMS-CORE-APP.Shared\obj\Debug\net8.0\ref\GLMS-CORE-APP.Shared.dll
